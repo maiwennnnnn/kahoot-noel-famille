@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kahoot de Noël en famille</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>🎄 Noël en famille</h1>
+        <p>Qui est le plus susceptible de... ?</p>
+    </header>
+
+    <main>
+        <section id="accueil">
+            <h2>Bienvenue au jeu de Noël !</h2>
+            <p>Retrouvez votre famille et découvrez ce que chacun pense des autres.</p>
+            <input id="prenom" type="text" placeholder="Ton prénom">
+            <button id="rejoindre">Rejoindre une partie</button>
+            <input id="code-partie" type="text" placeholder="Code de la partie">
+            <button id="creer-partie">Créer une partie</button>
+        </section>
+
+        <section id="jeu" hidden>
+            <h2 id="question"></h2>
+            <div id="joueurs"></div>
+            <p id="attente"></p>
+        </section>
+
+        <section id="resultats" hidden>
+            <h2>Résultats de la famille 🎅</h2>
+            <div id="liste-resultats"></div>
+        </section>
+    </main>
+</body>
+</html>
