@@ -1,0 +1,97 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #10251d;
+    color: white;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+header h1 {
+    color: #f5d477;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #ffffff;
+    font-size: 17px;
+}
+
+main {
+    max-width: 550px;
+    margin: 20px auto;
+}
+
+section {
+    background: #1b382b;
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid #52745b;
+    text-align: center;
+}
+
+h2 {
+    color: #f5d477;
+    margin-bottom: 20px;
+}
+
+p {
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 8px 0;
+    border-radius: 10px;
+    border: 1px solid #aaa;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 10px;
+    background: #c83d42;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:active {
+    opacity: 0.8;
+}
+
+#joueurs {
+    display: grid;
+    gap: 10px;
+}
+
+#joueurs button {
+    background: #315d43;
+}
+
+#attente {
+    margin-top: 20px;
+    color: #f5d477;
+}
+
+[hidden] {
+    display: none !important;
+}
